@@ -1,0 +1,11 @@
++----------------------+----------------+----------------------+---------------+------+-----------------+-------------+-------------+
+| Name                 | Kind           | Type                 | Storage Class | Size | Scope           | Location    | Initializer |
++----------------------+----------------+----------------------+---------------+------+-----------------+-------------+-------------+
+| a                    | variable       | int                  | auto          | 4    | global          | L:6 C:11    | 10          |
+| pi                   | variable       | float                | static        | 8    | global          | L:5 C:23    | 3.14        |
+| x                    | variable       | int                  | auto          | 4    | function main   | L:11 C:14   | 5           |
+| y                    | variable       | int                  | auto          | 4    | function main   | L:12 C:11   | null        |
+| z                    | variable       | char                 | auto          | 1    | block 2         | L:15 C:19   | 1           |
+| global_var           | variable       | int                  | auto          | 4    | global          | L:4 C:21    | 100         |
+| main                 | function       | void                 | auto          | 0    | global          | L:10 C:14   | null        |
++----------------------+----------------+----------------------+---------------+------+-----------------+-------------+-------------+
