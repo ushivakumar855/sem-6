@@ -1,0 +1,22 @@
+state = 0;
+for(;;)
+{
+	switch(state)
+	{
+		case 0: ch = nextChar();
+					if(isalpha(ch)
+							state = 1;
+					else
+							state = 3;
+					break;
+		case 1: ch = nextChar();
+					if(isalnum(ch))
+							state = 1;
+					else
+							state = 2;
+					break;
+		case 2: retract();
+			return(getToken(),installID());
+		case 3: fail();
+	}
+}

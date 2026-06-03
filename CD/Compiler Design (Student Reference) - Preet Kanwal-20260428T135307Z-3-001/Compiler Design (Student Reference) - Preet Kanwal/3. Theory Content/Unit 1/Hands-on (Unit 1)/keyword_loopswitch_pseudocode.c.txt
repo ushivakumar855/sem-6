@@ -1,0 +1,249 @@
+    state = 0;
+    while(1)
+    {
+        switch(state)
+        {			
+            case 0: 
+                ch = nextChar(str); // First input
+                if(ch == 'i')
+                        state = 1;
+                else if(ch == 'c')
+                        state = 5;
+                else if(ch == 'f')
+                        state = 9;
+                else if(ch == 'w')
+                        state = 16;
+                else if(ch == 'e')
+                        state = 21;
+                else
+                        state = 25;
+                break;
+
+            //Current input state:- "i"
+            case 1:
+                ch = nextChar(str);
+                if(ch == 'n')
+                    state = 2;
+                else if(ch == 'f')
+                    state = 4;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "in"
+            case 2:
+                ch = nextChar(str);
+                if(ch == 't')
+                    state = 3;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "int"
+            case 3:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            //Current input state:- "if"
+            case 4:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            //Current input state:- "c"
+            case 5:
+                ch = nextChar(str);
+                if(ch == 'h')
+                    state = 6;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "ch"
+            case 6:
+                ch = nextChar(str);
+                if(ch == 'a')
+                    state = 7;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "cha"
+            case 7:
+                ch = nextChar(str);
+                if(ch == 'r')
+                    state = 8;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "char"
+            case 8:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            //Current input state:- "f"
+            case 9:
+                ch = nextChar(str);
+                if(ch == 'l')
+                    state = 10;
+                else if(ch == 'o')
+                    state = 14;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "fl"
+            case 10:
+                ch = nextChar(str);
+                if(ch == 'o')
+                    state = 11;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "flo"
+            case 11:
+                ch = nextChar(str);
+                if(ch == 'a')
+                    state = 12;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "floa"
+            case 12:
+                ch = nextChar(str);
+                if(ch == 't')
+                    state = 13;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "float"
+            case 13:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            //Current input state:- "fo"
+            case 14:
+                ch = nextChar(str);
+                if(ch == 'r')
+                    state = 15;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "for"
+            case 15:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            //Current input state:- "w"
+            case 16:
+                ch = nextChar(str);
+                if(ch == 'h')
+                    state = 17;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "wh"
+            case 17:
+                ch = nextChar(str);
+                if(ch == 'i')
+                    state = 18;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "whi"
+            case 18:
+                ch = nextChar(str);
+                if(ch == 'l')
+                    state = 19;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "whil"
+            case 19:
+                ch = nextChar(str);
+                if(ch == 'e')
+                    state = 20;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "while"
+            case 20:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            //Current input state:- "e"
+            case 21:
+                ch = nextChar(str);
+                if(ch == 'l')
+                    state = 22;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "el"
+            case 22:
+                ch = nextChar(str);
+                if(ch == 's')
+                    state = 23;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "els"
+            case 23:
+                ch = nextChar(str);
+                if(ch == 'e')
+                    state = 24;
+                else
+                    state = 25;
+                break;
+
+            //Current input state:- "else"
+            case 24:
+                ch = nextChar(str);
+                if(!isalnum(ch))
+                    state = 26;  //retract and return
+                else
+                    state = 25;  //fail
+                break;
+
+            case 26: 
+                retract(str);
+                return("(keyword, %s)", getToken(str));
+            
+            case 25:
+                return(fail(str));
+        }
+    }

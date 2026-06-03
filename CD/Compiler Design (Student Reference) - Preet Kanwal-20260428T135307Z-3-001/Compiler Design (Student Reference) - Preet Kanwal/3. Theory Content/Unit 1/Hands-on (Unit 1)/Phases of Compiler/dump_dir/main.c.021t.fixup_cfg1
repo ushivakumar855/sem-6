@@ -1,0 +1,37 @@
+
+;; Function main (main, funcdef_no=0, decl_uid=3206, cgraph_uid=1, symbol_order=0)
+
+__attribute__((access ("^1[ ]", )))
+int main (int argc, char * * argv)
+{
+  int factorial;
+  int n;
+  int D.3214;
+
+  <bb 2> :
+  n = 6;
+  factorial = 1;
+  goto <bb 4>; [INV]
+
+  <bb 3> :
+  n.0_1 = n;
+  n = n.0_1 + -1;
+  factorial = factorial * n.0_1;
+
+  <bb 4> :
+  if (n > 1)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 5> :
+  printf ("Factorial = %d\n", factorial);
+  D.3214 = 0;
+
+  <bb 6> :
+<L3>:
+  return D.3214;
+
+}
+
+

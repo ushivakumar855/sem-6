@@ -1,0 +1,22 @@
+
+;; Function main (null)
+;; enabled by -tree-original
+
+
+{
+  int n = 6;
+  int factorial = 1;
+
+    int n = 6;
+    int factorial = 1;
+  goto <D.3211>;
+  <D.3212>:;
+  factorial = n--  * factorial;
+  <D.3211>:;
+  if (n > 1) goto <D.3212>; else goto <D.3210>;
+  <D.3210>:;
+  printf ((const char * restrict) "Factorial = %d\n", factorial);
+  return 0;
+}
+return 0;
+
