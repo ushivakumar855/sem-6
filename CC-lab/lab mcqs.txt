@@ -1,0 +1,127 @@
+monolithic
+advantage =>
+Elimination of network call overhead between internal modules.
+
+monolithic application fail => Because all modules share the same runtime and deployment unit.
+
+Locust => To simulate multiple users hitting an endpoint for load testing.
+
+disadvantage of monolithic
+disadvantage of A single bug in one feature can cause a single point of failure for the whole system.
+
+
+
+
+MicroServices
+MicroServices communte
+    REST APIs
+    Message queues (RabbitMQ)
+RabbitMQ => It functions as a message broker for asynchronous communication between services.
+
+
+
+Jenkins
+NGINX => To act as a load balancer and reverse proxy
+     distribute traffic among the containers, A website runs multiple backend containers and traffic is evenly distributed.
+load balancer => Distributes traffic across servers
+Automation using Jenkins => helps to CI/CD
+
+Portability (Docker)
+Scalability (K8s)
+
+Kubernetes
+manages deploy, scale, monitor containers
+    -Cluster > Node > Pod > Container (hierarchy)
+to handle multiple containers
+Self-healing
+Namespaces => disticts
+    Two apps with same name exist in different districts without conflict.
+when you scale a Kubernetes deployment to 5 replicas => 5 instances (pods) of the same application are created to handle traffic.
+Pods => citizen in a city
+Watch mode => shows pod creation and deletion in real time.
+
+Rolling update => A system updates app version without stopping service.
+
+pod => group of one or more containers , sharing network & storage
+if a Pod crashes => Kubernetes automatically recreates it (self-healing)
+for auto-scaling => Using Horizontal Pod Autoscaler (HPA) based on CPU/metrics          
+
+deployment over pod
+    Deployment ensures: 
+        multiple replicas
+        auto recovery
+        updates 
+
+
+Docker
+fater than vms => Share OS kernel → lightweight → faster startup
+portable
+docker download the image in layers
+container => instance of image, stateless (to solve this volumes are used )
+docker hub => ready made software
+Volume =>  For persistent memory ,  Multiple lock locker container also can access this. 
+Docker networks => helps docker containers to communte, communication
+
+docker not used in production =>
+    -Because Docker cannot handle:
+        auto scaling
+        failover
+        orchestration
+
+
+
+
+docker compose => YAML file, orchestration
+YAML => runs Multiple Docker containers help in automation. 
+-d => "detached mode," allowing it to run in the background
+
+
+Platform as a Service (PaaS) => hides the underlying hardware configuration, allowing developers to focus solely on services 
+like database schemas and table constraints
+
+SaaS =>  Ready to use as a service. 
+AWS EC2 (IaaS) =>   "PC on the internet" by manually configuring the RAM, CPUs, and Operating System
+Object Storage => 
+    -metadata
+    -large data storage
+    -Object storage scales independently
+    -Data is stored as unstructured blobs(images, vedioes) associated with metadata and a globally unique identifier.
+Block storage => 
+    -size and location
+    -Data requires high performance and structured access.
+    
+
+PaaS =>
+A startup needs to deploy a simple Python Flask application. They do not have a dedicated system administrator and want a solution where the 
+cloud provider handles the servers, storage, and runtime configuration.
+
+Vertical Scaling (Scale-up) => 
+Upgrading a server by replacing its single processor with a "Chonky System" containing powerful multi-core processors, higher capacity RAM, and GPUs
+
+
+
+
+
+
+distributed System
+    -system runs multiple nodes in Docker containers to simulate machines.
+    -leader => node manages decisions
+    -Raft algorithm => One node becomes leader and others act as followers
+    -Fault tolerance : leader node crashes, and another node automatically takes over
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

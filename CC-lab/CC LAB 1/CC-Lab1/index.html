@@ -1,0 +1,59 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Smart Research Agent UI</title>
+</head>
+<body class="bg-gray-50 p-6">
+
+  <div class="max-w-md mx-auto bg-white shadow-lg rounded-lg p-6 space-y-4">
+
+    <!-- Header -->
+    <h1 class="text-2xl font-bold text-center text-indigo-700">
+      Smart Research Agent
+    </h1>
+
+    <!-- Topic Input -->
+    <div class="flex space-x-2">
+      <input
+        type="text"
+        placeholder="Enter research topic..."
+        class="flex-1 border-gray-300 rounded-md p-2 focus:outline-indigo-500"
+      />
+      <button class="bg-indigo-600 text-white px-4 rounded-md hover:bg-indigo-700">
+        Go
+      </button>
+    </div>
+
+    <!-- Status -->
+    <p class="text-sm text-gray-600">
+      Status: Waiting for input...
+    </p>
+
+    <!-- Results -->
+    <div class="space-y-2">
+      <p class="text-lg font-semibold text-gray-800">Results:</p>
+      <ul class="list-disc list-inside text-indigo-600">
+        <li><a href="#" class="hover:underline">Paper A Title</a></li>
+        <li><a href="#" class="hover:underline">Paper B Title</a></li>
+        <li><a href="#" class="hover:underline">Paper C Title</a></li>
+      </ul>
+    </div>
+
+    <!-- Delivery Buttons -->
+    <div class="flex justify-around pt-2">
+      <button class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">
+        Send Email
+      </button>
+      <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+        Telegram
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>

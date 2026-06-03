@@ -1,0 +1,6 @@
+public url
+https://nmhumlbpahmrdhhdulau.supabase.co
+
+
+servce key
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5taHVtbGJwYWhtcmRoaGR1bGF1Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2OTA2NjQ2MSwiZXhwIjoyMDg0NjQyNDYxfQ.AteWq8zMJVYwOEpYxvOV43Iuh2aYdqy-R0lPLLKqxaY
